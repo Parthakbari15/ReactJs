@@ -1,0 +1,70 @@
+.card {
+  padding: 20px;
+  margin: 40px 20px;
+
+  background-color: blueviolet;
+  border-radius: 1em;
+  box-shadow: 0 0 2em #00000044;
+  transition: box-shadow 300ms;
+}
+.card:hover {
+  box-shadow: 0 0 2em #a9ac05c2;
+}
+.navbar-links li:hover {
+  box-shadow: 0 0 2em #f8f238;
+}
+.navbar {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 96%;
+  height: 64px;
+  z-index: 100;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  background-color: #280f2a;
+  color: #fff;
+}
+
+
+.navbar-logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navbar-links li:hover {
+  color: #280f2a;
+  background-color: #f8f238;
+  box-shadow: 0 0 1em #f8f238;
+
+  border-radius: 6px;
+  padding: auto;
+}
+
+.navbar-btn {
+  background-color: #f8f238;
+  color: #0f172a;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.navbar-btn:hover {
+  background-color: #e538f8;
+}
